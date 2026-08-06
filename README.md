@@ -2,10 +2,10 @@
 
 ### 👋 Hi, I'm Sirine Hjaij!
 #### Welcome to my GitHub profile!  
-#### I'm passionate about coding and continuous learning.
+#### 
 
 ### About Me
-- Currently working on exciting projects in web development and data science.
+- Currently working on exciting projects in AI and data science.
 - Always learning new technologies and improving my skills.
 - Looking to collaborate on open source and impactful projects.
 
