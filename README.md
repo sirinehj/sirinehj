@@ -13,8 +13,6 @@ My interests include:
 - ⚙️ Data Engineering & MLOps
 - 🔍 AI Evaluation & Optimization
 
-Currently exploring how AI agents can reason, interact with tools, automate workflows and solve real-world problems.
-
 ---
 
 ## 💼 Experience
